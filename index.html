@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Pour toi ❤️</title>
+<style>
+body{
+  text-align:center;
+  font-family:Arial;
+  background:linear-gradient(#ff9a9e,#fad0c4);
+  padding-top:40px;
+}
+img{
+  width:140px;
+  margin:15px;
+  border-radius:20px;
+  cursor:pointer;
+  transition:0.3s;
+}
+img:hover{transform:scale(1.1);}
+#msg{font-size:22px;margin-top:30px;color:#fff;}
+</style>
+</head>
+<body>
+
+<h1>Choisis une image 💖</h1>
+
+<img src="https://i.imgur.com/1X4JQ9G.png" onclick="show('Tu es la plus belle ❤️')">
+<img src="https://i.imgur.com/7yUVEZo.png" onclick="show('Je pense à toi chaque jour 💕')">
+<img src="https://i.imgur.com/9QOQZ5R.png" onclick="show('Je t’aime fort 😘')">
+
+<div id="msg"></div>
+
+<script>
+function show(text){
+  document.getElementById("msg").innerHTML = text;
+}
+</script>
+
+</body>
+</html>
